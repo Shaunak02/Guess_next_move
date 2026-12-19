@@ -1,0 +1,37 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Project data & generated outputs
+data/
+*.npy
+*.npz
+
+# Trained model weights & local binaries
+models/
+bin/
+*.pt
+*.pth
+*.onnx
+*.exe
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+
+# IDE & Windows OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
