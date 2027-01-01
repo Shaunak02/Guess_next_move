@@ -7,7 +7,7 @@ Built as a hands-on learning project combining classical computer vision (OpenCV
 ## Project Structure
 
 ```text
-chess-vision/
+Guess-next-move/
 ├── .venv/                  # Local virtual environment (ignored by git)
 ├── data/
 │   ├── raw/                # Original phone photos (ignored by git)
@@ -24,3 +24,36 @@ chess-vision/
 │   └── cli.py              # End-to-end CLI entry point
 ├── requirements.txt
 └── README.md
+```
+
+## Setup (Windows PowerShell)
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+## Usage
+
+### Milestone 1: Board Detection & Rectification
+
+Place test images inside `data/raw/` and run:
+
+```powershell
+python src/rectify.py
+```
+
+This detects the outer board quadrilateral, orders its corners, warps the image into a flat `800×800` top-down view, and overlays an 8×8 grid for visual verification.
+
+![Warped board](assets/warped_debug.jpg)
+![Grid overlay](assets/gridlines.jpg)
+
+## Milestones
+
+- [x] **Milestone 1:** Board detection, corner ordering, perspective warp, and 8×8 grid overlay (`src/rectify.py`)
+- [ ] **Milestone 2:** Piece recognition (square classification or YOLO + homography projection)
+- [ ] **Milestone 3:** Board orientation, sanity checks, and FEN generation
+- [ ] **Milestone 4:** Stockfish integration and move arrow back-projection using $H^{-1}$
+- [ ] **Milestone 5 (Optional):** Confidence flagging and lightweight UI
