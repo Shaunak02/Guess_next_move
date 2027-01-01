@@ -1,4 +1,4 @@
-# Guess next move
+# Chess Vision
 
 A Python CLI tool that takes a phone photo of a real chessboard, detects the board position, converts it to FEN, and suggests the best move using Stockfish.
 
@@ -7,8 +7,9 @@ Built as a hands-on learning project combining classical computer vision (OpenCV
 ## Project Structure
 
 ```text
-Guess-next-move/
+chess-vision/
 ├── .venv/                  # Local virtual environment (ignored by git)
+├── assets/                 # Sample output images for this README
 ├── data/
 │   ├── raw/                # Original phone photos (ignored by git)
 │   └── outputs/            # Warped boards, debug images, saved H matrices
